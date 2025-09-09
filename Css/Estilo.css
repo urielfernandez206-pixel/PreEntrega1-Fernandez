@@ -1,0 +1,100 @@
+header{
+    background-color: #222;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 25px;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Mozilla Headline", sans-serif;
+}
+
+body header nav ul a{
+    color: white;
+    text-decoration: none;
+    margin: 0px 20px;
+
+}
+
+footer{
+    background-color: #222;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+#Banner{
+    background-color: #f4f4f4;
+    padding: 30px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+.Producto{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 100px;
+    padding: 50px;
+}
+
+.producto {
+    border: 5px solid black;
+    padding: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.Producto img{
+    max-width: 100%;
+    height: auto;
+}
+
+.box-model{
+    width: 1000px;
+    height: 700px;
+    background-color: #d3ded3;
+    padding: 20px;
+    border: 1px solid black;
+    margin: 30px auto;
+    text-align: center;
+    font-size: 20px;
+    font-family: "Mozilla Headline", sans-serif;
+}
+
+.Stocks{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.stock{
+   border: 5px solid black;
+   padding: 100px;
+   text-align: center;
+   width: 300px;
+   font-family: "Mozilla Headline", sans-serif;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+#Nosotros{
+    text-align: center;
+    font-family: "Mozilla Headline", sans-serif;
+    font-size: 25px;
+}
+
+#Nosotros ul li{
+    list-style: none;
+}
